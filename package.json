@@ -1,0 +1,1 @@
+{"description":"One-line 2 A.M. bank account text, written deterministically to entry.txt.","engines":{"node":">=22"},"license":"MIT","name":"bank-text-2am-v2-20261216","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
